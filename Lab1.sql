@@ -1,5 +1,6 @@
 0} Basic Commands :
   1} To create Table => create table table_name(col1 datatype(size) , col2 Integer , col3 varchar(20), .....);
+  2} To create Table => create table new(co11 datatype(size),co12 Integer, co13 char(20),....)
   2} To Insert values into the table => insert into table_name values('col1_data' , 'col2_data' , ' col3_data',....);
   3} To view table => select * from table_name; or select col1_name from table_name; or select col1_name,col2_name from table_name;
   4} To update the vaules => update table_name set col1 = 'data' where col2='data2';
@@ -14,6 +15,9 @@
        Enter value for phone: 12345
        Enter value for address: thriller bark
        / : forward slash repeat the same insert details;
+
+-- Updated Line
+SELECT * FROM StudentDetails;
 
 
 0.1} Key Words:
